@@ -1,0 +1,35 @@
+[
+  {
+    "ts": "2026-01-11 20:28:50",
+    "status": "pre_start",
+    "reason": "دخل /start قبل مشاركة الرقم",
+    "name": "💍Z",
+    "username": "@nvjbvhno",
+    "user_id": 8276292813,
+    "chat_id": 8276292813,
+    "phone": "",
+    "phone_masked": ""
+  },
+  {
+    "ts": "2026-01-11 20:28:54",
+    "status": "pre_begin",
+    "reason": "ضغط زر ابدأ قبل مشاركة الرقم",
+    "name": "💍Z",
+    "username": "@nvjbvhno",
+    "user_id": 8276292813,
+    "chat_id": 8276292813,
+    "phone": "",
+    "phone_masked": ""
+  },
+  {
+    "ts": "2026-01-11 20:29:00",
+    "status": "rejected_non_qatari",
+    "reason": "رقم غير قطري",
+    "name": "💍Z",
+    "username": "@nvjbvhno",
+    "user_id": 8276292813,
+    "chat_id": 8276292813,
+    "phone": "14745293830",
+    "phone_masked": "*******3830"
+  }
+]
